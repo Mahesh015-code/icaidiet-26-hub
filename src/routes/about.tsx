@@ -11,6 +11,7 @@ import {
   CheckCircle,
   Building,
 } from "lucide-react";
+import ucwLogo from "@/assets/In Associate with .png";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -106,9 +107,9 @@ function AboutPage() {
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600 mb-2">
                 <Globe className="h-4 w-4" /> In Association With
               </div>
-              <h3 className="inline-flex max-w-full items-center rounded-sm bg-slate-950 px-3 py-2">
+              <h3 className="inline-flex max-w-full items-center rounded-sm bg-white px-3 py-2">
                 <img
-                  src="https://wpvip.guscancolleges.ca/ucanwest/wp-content/uploads/sites/3/2022/12/UCW-logo-outline-2x.webp?w=512&quality=85"
+                  src={ucwLogo}
                   alt="University Canada West, Canada"
                   className="h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-20"
                 />
